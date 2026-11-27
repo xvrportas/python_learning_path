@@ -9,7 +9,6 @@ DataCamp **Python Developer Associate** certification.
 | --- | --- |
 | `notes.md` | The main learning workbook: concepts, examples, pitfalls and cheat sheets |
 | `Practise_toolbox/` | Practice sets, each with a workbook (`*_workbook.md`) and a `set_up.py` |
-| `python_exes/` | Early practice exercises |
 | `draft.py` | Scratch space for trying things out |
 | `AGENTS.md` | Instructions for the AI tutor I study with (hints, not answers) |
 
